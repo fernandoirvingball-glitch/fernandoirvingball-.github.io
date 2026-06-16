@@ -1,0 +1,3 @@
+php-server.out
+php-server.err
+data/sessions/sess_*
